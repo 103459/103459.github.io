@@ -233,6 +233,10 @@ h3 {
   margin: 1.3rem 0 0.5rem;
 }
 .card p { margin: 0 0 0.8rem; }
+.intro { display: flex; align-items: center; gap: 1.1rem; margin-bottom: 0.4rem; }
+.intro h2 { margin: 0; }
+.portrait { width: 6.5rem; height: 6.5rem; flex: none; border-radius: 50%; object-fit: cover; border: 3px solid var(--gold); box-shadow: 0 0 0 3px var(--cape), 0 6px 18px rgba(40, 20, 10, 0.35); }
+@media (max-width: 760px) { .portrait { width: 5rem; height: 5rem; } }
 
 .traits, .timeline { list-style: none; padding: 0; margin: 0; }
 .traits li, .timeline li { padding: 0.45rem 0 0.45rem 1.6rem; position: relative; }
