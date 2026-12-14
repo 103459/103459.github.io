@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omer Efe Gevher · Portfolio</title>
+  <meta name="description" content="Software Development student met een eigen bedrijf, op zoek naar een stage in web, apps, AI of games.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/cinzel-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <div id="loader" role="status">
+    <div class="loader-tiles" aria-hidden="true"></div>
+    <p>De mozaïek wordt gelegd… <span id="loader-pct">0%</span></p>
+  </div>
+
+  <header class="nav">
+    <a class="brand" href="#top">Efe Gevher</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#over">Over mij</a>
+      <a href="#projecten">Projecten</a>
+      <a href="#vaardigheden">Vaardigheden</a>
+      <a href="#ervaring">Ervaring</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top" class="hero" data-view="0">
+      <div class="tabula">
+        <p class="eyebrow">Portfolio · Software Developer</p>
+        <h1>Omer Efe Gevher</h1>
+        <p class="kop">Software Development student met een eigen bedrijf, op zoek naar een stage in web, apps, AI of games.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#projecten">Bekijk projecten</a>
+          <a class="btn btn-line" href="https://github.com/103459" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#over" aria-label="Naar Over mij">Scroll</a>
+    </section>
+
+    <section id="over" class="panel left" data-view="1">
+      <div class="card">
+        <h2><span class="num">I</span> Over mij</h2>
+        <p>Ik ben Efe, tweedejaars student Software Development aan het Grafisch Lyceum Rotterdam. Ik bouw graag dingen die echt online staan: een filosofie-quiz website, een plantenapp in React Native en een 3D-game in Godot. Naast school heb ik een eigen bedrijf, Loopworks. Ik zoek een stage in een klein team waar ik webapps, mobiele apps, AI-tools of games kan bouwen en kan leren hoe een professioneel team werkt.</p>
+        <h3>Wat ik meebreng</h3>
+        <ul class="traits">
+          <li><strong>Ik leer snel.</strong> Voor PlantPal leerde ik React Native met een camera, trillen, geluid en een lichtsensor.</li>
+          <li><strong>Ik maak dingen af.</strong> Mydianoia staat live online, niet alleen op mijn laptop.</li>
+          <li><strong>Ik vraag door.</strong> Ik wil weten waarom iets zo werkt voordat ik het overneem.</li>
+          <li><strong>Ik ben creatief met techniek.</strong> Ik combineer code met design, video en games.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projecten" class="panel world" data-view="2">
+      <div class="card world-hint">
+        <h2><span class="num">II</span> Projecten</h2>
+        <p>Elk project heeft een eigen plek in deze wereld. Klik op een plek om het project te openen.</p>
+        <div class="project-list" aria-label="Projecten"></div>
+      </div>
+    </section>
+
+    <section id="vaardigheden" class="panel right" data-view="3">
+      <div class="card">
+        <h2><span class="num">III</span> Vaardigheden</h2>
+        <dl class="skills">
+          <dt>Talen</dt>
+          <dd><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>SQL (MySQL, SQLite)</span></dd>
+          <dt>Frameworks en engines</dt>
+          <dd><span>React Native (Expo)</span><span>Three.js</span><span>Godot</span></dd>
+          <dt>Tools</dt>
+          <dd><span>Git en GitHub</span><span>Visual Studio Code</span><span>AI-tools (Claude Code, Codex)</span></dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="ervaring" class="panel left" data-view="4">
+      <div class="card">
+        <h2><span class="num">IV</span> Ervaring en opleiding</h2>
+        <h3>Werkervaring</h3>
+        <ul class="timeline">
+          <li><strong>Loopworks</strong>, eigen bedrijf: advertenties voor webshops. Ondernemen, zelfstandig werken en verantwoordelijkheid nemen.</li>
+          <li><strong>Mydianoia</strong>, eigen website: bouwen, live zetten en bijhouden van een website met echte bezoekers.</li>
+        </ul>
+        <h3>Opleiding</h3>
+        <ul class="timeline">
+          <li><strong>Mbo 4 Software Developer</strong>, Grafisch Lyceum Rotterdam (leerjaar 2, bezig)</li>
+          <li><strong>Mbo 2 ICT-medewerker</strong> (diploma)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="panel center" data-view="5">
+      <div class="card">
+        <h2><span class="num">V</span> Contact</h2>
+        <p>Ik zoek een stage in een klein team: een startup, een kleine gamestudio of een digital agency. Bekijk mijn code op GitHub.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="https://github.com/103459" target="_blank" rel="noopener">github.com/103459</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Omer Efe Gevher · Gebouwd met Three.js · 3D-modellen uit mijn game (werktitel Mosaic Game)</p>
+    <p class="credit">Arend: gebaseerd op “Bald Eagle Flying Bird Model” door Pigcraft (Sketchfab), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, aangepast. Lettertypen Cinzel en EB Garamond (SIL Open Font License).</p>
+  </footer>
+
+  <div id="markers" aria-hidden="true"></div>
+
+  <aside id="project-card" class="card" hidden aria-live="polite">
+    <button class="close" aria-label="Terug naar de wereld">×</button>
+    <p class="tag"></p>
+    <h2><span class="num"></span> <span class="title"></span></h2>
+    <p class="text"></p>
+    <p class="tech"></p>
+    <div class="actions">
+      <a class="btn btn-gold link" target="_blank" rel="noopener"></a>
+      <button class="btn btn-small next">Volgend project</button>
+      <button class="btn btn-small back">Terug naar de wereld</button>
+    </div>
+  </aside>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
