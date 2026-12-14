@@ -183,6 +183,8 @@ h1 {
 .btn-line:hover, .btn-line:focus-visible { background: rgba(217, 169, 62, 0.18); }
 .btn-small { font-size: 0.72rem; padding: 0.45rem 0.8rem; color: var(--cape-dark); border-color: var(--cape); }
 .btn-small:hover, .btn-small:focus-visible { background: var(--cape); color: var(--cream); }
+#contact .btn-line { color: var(--cape-dark); border-color: var(--cape); }
+#contact .btn-line:hover, #contact .btn-line:focus-visible { background: var(--cape); color: var(--cream); }
 
 .scroll-hint {
   position: absolute;
